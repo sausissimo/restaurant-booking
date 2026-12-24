@@ -7,6 +7,10 @@ import java.util.ArrayList;
 public class InMemoryReservationRepository implements ReservationRepository {
     private ArrayList<Reservation> list;
 
+    public InMemoryReservationRepository() {
+        this.list = new ArrayList<Reservation>();
+    }
+
     @Override
     public void save(Reservation res) {
         list.add(res);
