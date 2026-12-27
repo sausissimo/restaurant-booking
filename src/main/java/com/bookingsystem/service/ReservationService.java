@@ -21,7 +21,7 @@ public class ReservationService {
         }
         reservationRepository.save(reservation);
         notifier.notify(reservation.getName(),
-                "A reservation is created: %s\n".formatted(reservation.toString())
+                "A reservation is created: %s".formatted(reservation.toString())
         );
     }
 }
