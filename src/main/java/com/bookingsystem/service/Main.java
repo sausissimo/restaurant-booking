@@ -39,6 +39,9 @@ public class Main {
             ReservationService service2 = context.getBean(ReservationService.class);
             System.out.println(service == service2);
             System.out.println(service.equals(service2));
+
+//            Notifier ConsoleNotifier1 = context.getBean(Notifier.class);
+//            Notifier ConsoleNotifier2 = context.getBean(Notifier.class); see README.md
         }
     }
 }
